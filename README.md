@@ -6,22 +6,22 @@ A full-stack food discovery and online food ordering application built with **Re
 
 ### Desktop View
 
-\<p align="center">   \<img src="screenshots/homepage.png" alt="FoodieHub Homepage" width="48%" />   \<img src="screenshots/homepage1.png" alt="FoodieHub Homepage View 2" width="48%" /> \</p>
+<p align="center">   <img src="screenshots/homepage.png" alt="FoodieHub Homepage" width="48%" />   <img src="screenshots/homepage1.png" alt="FoodieHub Homepage View 2" width="48%" /> </p>
 
-\<p align="center">   \<img src="screenshots/login.png" alt="FoodieHub Login" width="48%" />   \<img src="screenshots/menucatelog.png" alt="Restaurant Menu Catalog" width="48%" /> \</p>
+<p align="center">   <img src="screenshots/login.png" alt="FoodieHub Login" width="48%" />   <img src="screenshots/menucatelog.png" alt="Restaurant Menu Catalog" width="48%" /> </p>
 
-\<p align="center">
-&#x20; \<img src="screenshots/mycart.png" alt="FoodieHub Cart" width="48%" />
-&#x20; \<img src="screenshots/deliverydetails.png" alt="FoodieHub Delivery Details" width="48%" />
-\</p>
+<p align="center">
+&#x20; <img src="screenshots/mycart.png" alt="FoodieHub Cart" width="48%" />
+&#x20; <img src="screenshots/deliverydetails.png" alt="FoodieHub Delivery Details" width="48%" />
+</p>
 
 ### Mobile View
 
-\<p align="center">
-&#x20; \<img src="screenshots/mobileview1.png" alt="FoodieHub Mobile View 1" width="30%" />
-&#x20; \<img src="screenshots/mobileview2.png" alt="FoodieHub Mobile View 2" width="30%" />
-&#x20; \<img src="screenshots/mobileview3.png" alt="FoodieHub Mobile View 3" width="30%" />
-\</p>
+<p align="center">
+&#x20; <img src="screenshots/mobileview1.png" alt="FoodieHub Mobile View 1" width="30%" />
+&#x20; <img src="screenshots/mobileview2.png" alt="FoodieHub Mobile View 2" width="30%" />
+&#x20; <img src="screenshots/mobileview3.png" alt="FoodieHub Mobile View 3" width="30%" />
+</p>
 
 ## Features
 
@@ -134,47 +134,47 @@ Delivery Partner Accepts
 
 ```text
 foodiehub/
-│
-├── backend/
-│   ├── app/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   └── utils/
-│   │
-│   ├── instance/
-│   ├── config.py
-│   ├── requirements.txt
-│   ├── run.py
-│   ├── seed_database.py
-│   └── seed_promos.py
-│
-├── public/
-│
-├── screenshots/
-│   ├── homepage.png
-│   ├── homepage1.png
-│   ├── login.png
-│   ├── menucatelog.png
-│   ├── mycart.png
-│   ├── deliverydetails.png
-│   ├── mobileview1.png
-│   ├── mobileview2.png
-│   └── mobileview3.png
-│
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── context/
-│   ├── data/
-│   ├── pages/
-│   └── services/
-│
-├── .gitignore
-├── index.html
-├── package.json
-├── package-lock.json
-└── vite.config.js
+â”‚
+â”œâ”€â”€ backend/
+â”‚   â”œâ”€â”€ app/
+â”‚   â”‚   â”œâ”€â”€ models/
+â”‚   â”‚   â”œâ”€â”€ routes/
+â”‚   â”‚   â”œâ”€â”€ services/
+â”‚   â”‚   â””â”€â”€ utils/
+â”‚   â”‚
+â”‚   â”œâ”€â”€ instance/
+â”‚   â”œâ”€â”€ config.py
+â”‚   â”œâ”€â”€ requirements.txt
+â”‚   â”œâ”€â”€ run.py
+â”‚   â”œâ”€â”€ seed_database.py
+â”‚   â””â”€â”€ seed_promos.py
+â”‚
+â”œâ”€â”€ public/
+â”‚
+â”œâ”€â”€ screenshots/
+â”‚   â”œâ”€â”€ homepage.png
+â”‚   â”œâ”€â”€ homepage1.png
+â”‚   â”œâ”€â”€ login.png
+â”‚   â”œâ”€â”€ menucatelog.png
+â”‚   â”œâ”€â”€ mycart.png
+â”‚   â”œâ”€â”€ deliverydetails.png
+â”‚   â”œâ”€â”€ mobileview1.png
+â”‚   â”œâ”€â”€ mobileview2.png
+â”‚   â””â”€â”€ mobileview3.png
+â”‚
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ assets/
+â”‚   â”œâ”€â”€ components/
+â”‚   â”œâ”€â”€ context/
+â”‚   â”œâ”€â”€ data/
+â”‚   â”œâ”€â”€ pages/
+â”‚   â””â”€â”€ services/
+â”‚
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ index.html
+â”œâ”€â”€ package.json
+â”œâ”€â”€ package-lock.json
+â””â”€â”€ vite.config.js
 ```
 
 ## Getting Started
